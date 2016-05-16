@@ -1,4 +1,4 @@
-**### Materials (BOM)**
+### **Materials (BOM)**
 
 
 1. A 3D Printer
